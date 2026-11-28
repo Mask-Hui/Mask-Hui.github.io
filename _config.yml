@@ -8,7 +8,7 @@
 # Site Settings
 title                    : "Qihui Zhang's Homepage"
 description              : "Researcher in Trustworthy AI and Multi-modal Learning at Peking University."
-repository               : "Mask-Hui/github.io"
+repository               : "Mask-Hui/Mask-Hui.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
@@ -27,9 +27,9 @@ author:
   location         : "Shenzhen, China"
   employer         :
   pubmed           : 
-  googlescholar    : "https://scholar.google.cz/citations?user=ZdgtY0EAAAAJ"
-  email            : "zqhui_scu@foxmail.com"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
+  googlescholar    : "https://scholar.google.com/citations?user=ZdgtY0EAAAAJ"
+  email            : "qhzhang25@stu.pku.edu.cn"
+  researchgate     : "https://www.researchgate.net/profile/Qihui-Zhang-13/research"
   uri              :
   bitbucket        :
   codepen          :

@@ -1,19 +1,46 @@
 <script>
     $(document).ready(function () {
+        var repo = '{{ site.repository }}';
+        var cdnUrl = 'https://cdn.jsdelivr.net/gh/' + repo + '@google-scholar-stats/gs_data.json';
+        var rawUrl = 'https://raw.githubusercontent.com/' + repo + '/google-scholar-stats/gs_data.json';
+
+        function applyCitationData(data) {
+            if (!data || typeof data['citedby'] === 'undefined') return;
+            var totalCitation = Number(data['citedby']);
+            if (isNaN(totalCitation) || totalCitation <= 0) return;
+
+            var totalCitEl = document.getElementById('total_cit');
+            if (totalCitEl) {
+                totalCitEl.innerHTML = totalCitation.toLocaleString('en-US');
+            }
+
+            var approxCitEl = document.getElementById('total_cit_approx');
+            if (approxCitEl) {
+                var floored = Math.floor(totalCitation / 100) * 100;
+                approxCitEl.innerHTML = floored.toLocaleString('en-US') + '+';
+            }
+
+            var citationEles = document.getElementsByClassName('show_paper_citations');
+            if (citationEles && data['publications']) {
+                Array.prototype.forEach.call(citationEles, function (element) {
+                    var paperId = element.getAttribute('data');
+                    if (paperId && data['publications'][paperId] && typeof data['publications'][paperId]['num_citations'] !== 'undefined') {
+                        element.innerHTML = '| Citations: ' + data['publications'][paperId]['num_citations'];
+                    }
+                });
+            }
+        }
+
         {% if site.google_scholar_stats_use_cdn %}
-        var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
+        var primaryUrl = cdnUrl;
+        var fallbackUrl = rawUrl;
         {% else %}
-        var gsDataBaseUrl = 'https://raw.githubusercontent.com/{{ site.repository }}/'
+        var primaryUrl = rawUrl;
+        var fallbackUrl = cdnUrl;
         {% endif %}
-        $.getJSON(gsDataBaseUrl + "google-scholar-stats/gs_data.json", function (data) {
-            var totalCitation = data['citedby']
-            document.getElementById('total_cit').innerHTML = totalCitation;
-            var citationEles = document.getElementsByClassName('show_paper_citations')
-            Array.prototype.forEach.call(citationEles, element => {
-                var paperId = element.getAttribute('data')
-                var numCitations = data['publications'][paperId]['num_citations']
-                element.innerHTML = '| Citations: ' + numCitations;
-            });
+
+        $.getJSON(primaryUrl, applyCitationData).fail(function () {
+            $.getJSON(fallbackUrl, applyCitationData);
         });
-    })
+    });
 </script>
