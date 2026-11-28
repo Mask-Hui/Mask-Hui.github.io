@@ -17,16 +17,15 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am **Qihui Zhang (张祺珲)**, a second-year Master's student at the <a href='https://www.ece.pku.edu.cn/'>School of Electronic and Computer Engineering</a>, <a href='https://english.pku.edu.cn/'><img src="images/pku.png" style='width: 1.2em; vertical-align: sub;'> Peking University</a>, advised by <a href='https://yuanli2333.github.io/'>Prof. Li Yuan</a>. You can reach me via email at `qhzhang25@stu.pku.edu.cn`. Currently, I am a Research Intern at <a href='https://seed.bytedance.com/'><img src="images/seed_logo.png" style='height: 0.95em; vertical-align: baseline;'></a> (Multimodal Post-Training). Previously, I was a Research Intern at Alibaba <a href='https://damo.alibaba.com/'><img src="images/DAMO.png" style='height: 1.2em; vertical-align: sub;'> DAMO Academy</a>, mentored by <a href='https://ybsong00.github.io'>Dr. Yibing Song</a>, and at the PKU & Rabbitpre AI Joint Lab.
+I am **Qihui Zhang (张祺珲)**, a Master's student at the <a href='https://www.ece.pku.edu.cn/'>School of Electronic and Computer Engineering</a>, <a href='https://english.pku.edu.cn/'><img src="images/pku.png" style='width: 1.2em; vertical-align: sub;'> Peking University</a>, advised by <a href='https://yuanli2333.github.io/'>Prof. Li Yuan</a>. Prior to PKU, I received my B.Eng. degree in Software Engineering from **Sichuan University** (Top 2%, GPA 3.91/4.00), with visiting research experience at **LAIR, Lehigh University** (advised by Prof. Lichao Sun) and **NUS**. Currently, I am a Research Intern in Multimodal Post-Training at <a href='https://seed.bytedance.com/'><img src="images/seed_logo.png" style='height: 0.95em; vertical-align: baseline;'></a>, working on the *Seedream* and *Seedance* series. Previously, I interned at Alibaba <a href='https://damo.alibaba.com/'><img src="images/DAMO.png" style='height: 1.2em; vertical-align: sub;'> DAMO Academy</a> (mentored by <a href='https://ybsong00.github.io'>Dr. Yibing Song</a>) and the **PKU & Rabbitpre AI Joint Lab**.
 
-My research focuses on building **Capable and Trustworthy AGI**, with specific interests in **Human Alignment**, **Reward Modeling & Post-Training**, **Multi-modal Learning**, and **Model Safety**. I have published 15+ papers at top-tier conferences (CVPR, ICML, NeurIPS, ICLR, AAAI), with **<span id="total_cit_approx">3,500+</span> citations** (<a href='https://scholar.google.com/citations?user=ZdgtY0EAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2FMask-Hui%2FMask-Hui.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations" style="vertical-align: middle;"></a>). I am also a recipient of the **National Scholarship** (Top 0.2%, twice) and winner of multiple national coding competitions. For more details on my publications, please visit my profiles on [Google Scholar](https://scholar.google.com/citations?user=ZdgtY0EAAAAJ), [Semantic Scholar](https://www.semanticscholar.org/author/Qihui-Zhang/46324457), and [ResearchGate](https://www.researchgate.net/profile/Qihui-Zhang-13/research).
+My research centers on building **capable, aligned, and trustworthy multimodal foundation models**, focusing on **(1) Multimodal Post-Training & RL** (reward modeling, verifiers, and RLHF/RLVR for visual generation and editing), **(2) Automated Evaluation & Human Alignment** (*MLLM-as-a-Judge* and zero-shot/unsupervised reward signals), and **(3) Model Safety & Trustworthiness**. I have published **15+ papers** at premier venues including **CVPR, NeurIPS, ICML, ICLR, AAAI, and NAACL** (with multiple **Oral** and **Spotlight** presentations), accumulating **<span id="total_cit_approx">3,500+</span> citations** (<a href='https://scholar.google.com/citations?user=ZdgtY0EAAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fraw.githubusercontent.com%2FMask-Hui%2FMask-Hui.github.io%2Fgoogle-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations" style="vertical-align: middle;"></a>) on [Google Scholar](https://scholar.google.com/citations?user=ZdgtY0EAAAAJ). I am also a two-time recipient of the **National Scholarship** (Top 0.2%). Feel free to reach out via email at `qhzhang25@stu.pku.edu.cn` for academic discussions and collaborations.
 
 
 <span class='anchor' id='news'></span>
 # 🔥 News
 - *2026.09.25:* &nbsp;🎉🎉 **Read It Back (SpectraReward)** has been accepted by **NeurIPS** 2026 <strong>(Spotlight)</strong>!
 - *2026.05.01:* &nbsp;🎉🎉 **Clipping Bottleneck** has been accepted by **ICML** 2026!
-- *2025.12.01:* &nbsp;🎉🎉 I have started my internship at **ByteDance Seed** (Multimodal Post-Training)!
 - *2025.10.21:* &nbsp;🎉🎉 **TrustGen** has been accepted by **ICLR** 2026!
 - *2025.10.21:* &nbsp;🎉🎉 **AsFT** **(Oral)** and **REACT-LLM** have been accepted by **AAAI** 2026!
 - *2025.10.21:* &nbsp;🎉🎉 We have released the technical report, code, and weights of **UniWorld-V2 (Edit-R1)**!
@@ -73,7 +72,7 @@ My research focuses on building **Capable and Trustworthy AGI**, with specific i
 
 [Read It Back: Pretrained MLLMs Are Zero-Shot Reward Models for Text-to-Image Generation](https://arxiv.org/abs/2607.11886)
 
-Runhui Huang \*, **Qihui Zhang** \*, Zhe Liu, Yu Gao, Jie Wu, Hengshuang Zhao (*: equal contribution)
+Runhui Huang, **Qihui Zhang**, Zhe Liu, Yu Gao, Jie Wu, Hengshuang Zhao
 
 [**Project Page**](https://huangrh99.github.io/projects/SpectraReward/) | [**Code**](https://github.com/huangrh99/AlphaGRPO)
 
@@ -294,7 +293,7 @@ Xiao Chen \*, **Qihui Zhang** \*, Yan Wang (*: equal contribution)
 
 <span class='anchor' id='internships'></span>
 # 💻 Internships
-- *2025.12 - Present*, Research Intern, **ByteDance Seed** — Multimodal Post-Training (*Seedream 5.0 Pro*, *Seedream 5.5* & *Seedance 2.5*: Reward Model, Verifier, RLHF).
+- Research Intern, **ByteDance Seed** — Multimodal Post-Training (*Seedream 5.0 Pro*, *Seedream 5.5* & *Seedance 2.5*: Reward Model, Verifier, RLHF).
 - *2025.08 - 2025.10*, Research Intern, **Peking University & Rabbitpre AI Joint Lab** — Developed [UniWorld-V2 / Edit-R1](https://arxiv.org/abs/2510.16888) (Reward Modeling, Human Alignment Evaluation & Pipeline Optimization).
 - *2024.08 - 2025.08*, Research Intern, Visual Technology Lab, Alibaba <a href='https://damo.alibaba.com/'>DAMO Academy</a> (Mentored by <a href='https://ybsong00.github.io'>Dr. Yibing Song</a>) — Image-Caption Alignment Evaluation, [Xunguang](https://xunguang.com/#/home) Automated Video Editing Evaluation & CLIP Video Editing Agent.
 
@@ -304,4 +303,6 @@ Xiao Chen \*, **Qihui Zhang** \*, Yan Wang (*: equal contribution)
 - Conference Reviewer for ICLR, ICML, NeurIPS, ACL
 - Journal Reviewer for ACM Transactions on Information Systems (ACM TOIS)
 
-<a href="https://mapmyvisitors.com/web/1by88" title="Visit tracker"><img src="https://mapmyvisitors.com/map.png?d=2oex5D8qKbBfWJUKlE7fKLMjNMnbSwuTVbAniKBUy8w&cl=ffffff" /></a>
+<div style="max-width: 300px; margin: 2.5em auto 0.5em; text-align: center;">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=2oex5D8qKbBfWJUKlE7fKLMjNMnbSwuTVbAniKBUy8w&cl=ffffff&w=a"></script>
+</div>

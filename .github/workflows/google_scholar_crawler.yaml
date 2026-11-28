@@ -5,6 +5,9 @@ on:
   push:
     branches:
       - main
+    paths:
+      - 'google_scholar_crawler/**'
+      - '.github/workflows/google_scholar_crawler.yaml'
   schedule:
     - cron: '0 8 * * *'
 
