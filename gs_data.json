@@ -1,0 +1,255 @@
+{
+  "container_type": "Author",
+  "filled": [
+    "basics",
+    "publications",
+    "indices",
+    "counts"
+  ],
+  "scholar_id": "ZdgtY0EAAAAJ",
+  "source": "AUTHOR_PROFILE_PAGE",
+  "name": "Qihui Zhang",
+  "affiliation": "Peking University",
+  "interests": [
+    "Reinforcement Learning",
+    "Multi-Modality",
+    "Reward Model"
+  ],
+  "citedby": 3581,
+  "citedby5y": 3570,
+  "hindex": 12,
+  "hindex5y": 12,
+  "i10index": 13,
+  "i10index5y": 13,
+  "publications": {
+    "ZdgtY0EAAAAJ:M3ejUd6NZC8C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "TrustLLM: Trustworthiness in Large Language Models",
+        "pub_year": "2024",
+        "citation": "[ICML 2024] 41st International Conference on Machine Learning, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:M3ejUd6NZC8C",
+      "num_citations": 1118
+    },
+    "ZdgtY0EAAAAJ:Se3iqnhoufwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge",
+        "pub_year": "2025",
+        "citation": "[ICLR 2025] 13th International Conference on Learning Representations, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:Se3iqnhoufwC",
+      "num_citations": 701
+    },
+    "ZdgtY0EAAAAJ:qjMakFHDy7sC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "MLLM-as-a-Judge: Assessing Multimodal LLM-as-a-Judge with Vision-Language Benchmark",
+        "pub_year": "2024",
+        "citation": "[ICML 2024 Oral] 41st International Conference on Machine Learning, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:qjMakFHDy7sC",
+      "num_citations": 631
+    },
+    "ZdgtY0EAAAAJ:YFjsv_pBGBYC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "MetaTool Benchmark for Large Language Models: Deciding Whether to Use Tools and Which to Use",
+        "pub_year": "2024",
+        "citation": "[ICLR 2024] 12th International Conference on Learning Representations, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:YFjsv_pBGBYC",
+      "num_citations": 337
+    },
+    "ZdgtY0EAAAAJ:u-x6o8ySG0sC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "TrustGPT: Benchmark for Trustworthy and Responsible Large Language Models",
+        "pub_year": "2023",
+        "citation": "arXiv preprint arXiv:2306.11507, 2023"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:u-x6o8ySG0sC",
+      "num_citations": 176
+    },
+    "ZdgtY0EAAAAJ:WF5omc3nYNoC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "GUI-World: A Video Benchmark and Dataset for Multimodal GUI-oriented Understanding",
+        "pub_year": "2025",
+        "citation": "[ICLR 2025] 13th International Conference on Learning Representations, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:WF5omc3nYNoC",
+      "num_citations": 123
+    },
+    "ZdgtY0EAAAAJ:4DMP91E08xMC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "LLM-as-a-Coauthor: Can Mixed Human-Written and Machine-Generated Text Be Detected?",
+        "pub_year": "2024",
+        "citation": "[NAACL 2024 Findings] 2024 Annual Conference of the North American Chapter …, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:4DMP91E08xMC",
+      "num_citations": 116
+    },
+    "ZdgtY0EAAAAJ:ZeXyd9-uunAC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "DataGen: Unified Synthetic Dataset Generation via Large Language Models",
+        "pub_year": "2024",
+        "citation": "[ICLR 2025] 13th International Conference on Learning Representations, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:ZeXyd9-uunAC",
+      "num_citations": 104
+    },
+    "ZdgtY0EAAAAJ:bFI3QPDXJZMC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Edit-R1: Reinforce Image Editing with Diffusion Negative-aware Finetuning and MLLM Implicit Feedback",
+        "pub_year": "2025",
+        "citation": "arXiv preprint arXiv:2510.16888, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:bFI3QPDXJZMC",
+      "num_citations": 74
+    },
+    "ZdgtY0EAAAAJ:IWHjjKOFINEC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "TrustGen: A Platform of Dynamic Benchmarking on the Trustworthiness of Generative Foundation Models",
+        "pub_year": "2026",
+        "citation": "[ICLR 2026] 14th International Conference on Learning Representations, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:IWHjjKOFINEC",
+      "num_citations": 73
+    },
+    "ZdgtY0EAAAAJ:_kc_bZDykSQC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "HonestLLM: Toward an Honest and Helpful Large Language Model",
+        "pub_year": "2024",
+        "citation": "[NeurIPS 2024] 38th Annual Conference on Neural Information Processing Systems, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:_kc_bZDykSQC",
+      "num_citations": 66
+    },
+    "ZdgtY0EAAAAJ:ns9cj8rnVeAC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "AsFT: Anchoring Safety During LLM Fine-Tuning Within Narrow Safety Basin",
+        "pub_year": "2026",
+        "citation": "[AAAI 2026 Oral] 40th Annual AAAI Conference on Artificial Intelligence, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:ns9cj8rnVeAC",
+      "num_citations": 29
+    },
+    "ZdgtY0EAAAAJ:-f6ydRqryjwC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "UPME: An Unsupervised Peer Review Framework for Multimodal Large Language Model Evaluation",
+        "pub_year": "2025",
+        "citation": "[CVPR 2025] The IEEE/CVF Conference on Computer Vision and Pattern …, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:-f6ydRqryjwC",
+      "num_citations": 12
+    },
+    "ZdgtY0EAAAAJ:NaGl4SEjCO4C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "CoT-lized Diffusion: Let's Reinforce T2I Generation Step-by-step",
+        "pub_year": "2025",
+        "citation": "[NeurIPS 2025] 39th Annual Conference on Neural Information Processing Systems, 2025"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:NaGl4SEjCO4C",
+      "num_citations": 9
+    },
+    "ZdgtY0EAAAAJ:hqOjcs7Dif8C": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Cliff: Leveraging Ambiguous Samples for Enhanced Test-Time Adaptation",
+        "pub_year": "2024",
+        "citation": "[ECAI 2024 Oral] 27th European Conference on Artificial Intelligence 392 …, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:hqOjcs7Dif8C",
+      "num_citations": 4
+    },
+    "ZdgtY0EAAAAJ:UeHWp8X0CEIC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Triplet-constraint Transformer with Multi-scale Refinement for Dose Prediction in Radiotherapy",
+        "pub_year": "2024",
+        "citation": "[ISBI 2024] IEEE 21st International Symposium on Biomedical Imaging, 2024"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:UeHWp8X0CEIC",
+      "num_citations": 3
+    },
+    "ZdgtY0EAAAAJ:fQNAKQ3IYiAC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Read It Back: Pretrained MLLMs Are Zero-Shot Reward Models for Text-to-Image Generation",
+        "pub_year": "2026",
+        "citation": "[NeurIPS 2026 Spotlight] The 40th Annual Conference on Neural Information …, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:fQNAKQ3IYiAC",
+      "num_citations": 2
+    },
+    "ZdgtY0EAAAAJ:OU6Ihb5iCvQC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "REACT-LLM: A Benchmark for Evaluating LLM Integration with Causal Features in Clinical Prognostic Tasks",
+        "pub_year": "2026",
+        "citation": "[AAAI 2026] 40th Annual AAAI Conference on Artificial Intelligence, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:OU6Ihb5iCvQC",
+      "num_citations": 2
+    },
+    "ZdgtY0EAAAAJ:LPZeul_q3PIC": {
+      "container_type": "Publication",
+      "source": "AUTHOR_PUBLICATION_ENTRY",
+      "bib": {
+        "title": "Clipping Bottleneck: Stabilizing RLVR via Stochastic Recovery of Near-Boundary Signals",
+        "pub_year": "2026",
+        "citation": "[ICML 2026] 43rd International Conference on Machine Learning, 2026"
+      },
+      "filled": false,
+      "author_pub_id": "ZdgtY0EAAAAJ:LPZeul_q3PIC",
+      "num_citations": 1
+    }
+  },
+  "updated": "2026-12-05T16:53:22.713520+00:00"
+}
